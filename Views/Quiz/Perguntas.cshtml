@@ -1,0 +1,26 @@
+@model List<QuizCS.Modelos.Pergunta>
+
+    @{
+    ViewData["Title"] = "Perguntas do Quiz";
+    }
+
+    <h1>Quiz CS</h1>
+    <form method="post" asp-action="Resultado">
+        @for (int i = 0; i < Model.Count; i++)
+    {
+        <div class="mb-3">
+            <p><b>Pergunta @(i+1):</b> @Model[i].Texto</p>
+            @for (int j = 0; j < Model[i].Opcoes.Length; j++)
+            {
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="respostas[@i]" value="@j" id="pergunta@(i)_opcao@(j)" />
+                <label class="form-check-label" for="pergunta@(i)_opcao@(j)">
+                    @Model[i].Opcoes[j]
+                </label>
+            </div>
+            }
+        </div>
+        <hr />
+    }
+        <button type="submit" class="btn btn-success">Enviar Respostas</button>
+    </form>

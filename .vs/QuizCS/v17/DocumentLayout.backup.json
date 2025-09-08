@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\QuizCS.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuizCS.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Controladores\\QuizControlador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controladores\\QuizControlador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Resultado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Quiz\\Resultado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Perguntas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Quiz\\Perguntas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Quiz\\Inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Quiz\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Modelos\\Pergunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Modelos\\Pergunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vaspt\\source\\repos\\QuizCS\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T05:24:45.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Resultado.cshtml",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Resultado.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\Resultado.cshtml",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Resultado.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\Resultado.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T05:24:32.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Perguntas.cshtml",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Perguntas.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\Perguntas.cshtml",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Perguntas.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\Perguntas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T05:24:25.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Inicio.cshtml",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Inicio.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\Inicio.cshtml",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Views\\Quiz\\Inicio.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\Inicio.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T05:24:21.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pergunta.cs",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Modelos\\Pergunta.cs",
+              "RelativeDocumentMoniker": "Modelos\\Pergunta.cs",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Modelos\\Pergunta.cs",
+              "RelativeToolTip": "Modelos\\Pergunta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:24:03.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuizControlador.cs",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Controladores\\QuizControlador.cs",
+              "RelativeDocumentMoniker": "Controladores\\QuizControlador.cs",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Controladores\\QuizControlador.cs",
+              "RelativeToolTip": "Controladores\\QuizControlador.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:23:53.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:23:35.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizCS.csproj",
+              "DocumentMoniker": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\QuizCS.csproj",
+              "RelativeDocumentMoniker": "QuizCS.csproj",
+              "ToolTip": "C:\\Users\\vaspt\\source\\repos\\QuizCS\\QuizCS.csproj",
+              "RelativeToolTip": "QuizCS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-08T05:23:30.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
